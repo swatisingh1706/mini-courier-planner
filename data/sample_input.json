@@ -1,0 +1,110 @@
+{
+  "vehicle_capacity": 15,
+  "depot": "Depot",
+  "parcels": [
+    {
+      "parcel_id": "P101",
+      "weight": 5,
+      "priority": 2,
+      "deadline": "10:30",
+      "value": 30,
+      "destination": "A"
+    },
+    {
+      "parcel_id": "P102",
+      "weight": 8,
+      "priority": 1,
+      "deadline": "09:45",
+      "value": 50,
+      "destination": "B"
+    },
+    {
+      "parcel_id": "P103",
+      "weight": 7,
+      "priority": 3,
+      "deadline": "11:00",
+      "value": 40,
+      "destination": "C"
+    },
+    {
+      "parcel_id": "P104",
+      "weight": 4,
+      "priority": 1,
+      "deadline": "10:00",
+      "value": 35,
+      "destination": "D"
+    },
+    {
+      "parcel_id": "P105",
+      "weight": 6,
+      "priority": 2,
+      "deadline": "10:15",
+      "value": 45,
+      "destination": "A"
+    },
+    {
+      "parcel_id": "P106",
+      "weight": 3,
+      "priority": 4,
+      "deadline": "12:00",
+      "value": 20,
+      "destination": "C"
+    }
+  ],
+  "road_network": {
+    "vertices": [
+      "Depot",
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "edges": [
+      [
+        "Depot",
+        "A",
+        4
+      ],
+      [
+        "Depot",
+        "B",
+        6
+      ],
+      [
+        "A",
+        "B",
+        2
+      ],
+      [
+        "A",
+        "C",
+        5
+      ],
+      [
+        "B",
+        "C",
+        3
+      ],
+      [
+        "B",
+        "D",
+        7
+      ],
+      [
+        "C",
+        "D",
+        2
+      ],
+      [
+        "A",
+        "D",
+        8
+      ],
+      [
+        "Depot",
+        "D",
+        10
+      ]
+    ]
+  }
+}
